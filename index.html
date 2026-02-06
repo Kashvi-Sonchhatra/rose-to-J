@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>rose to J</title>
+
+<style>
+  body {
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .rose {
+    display: grid;
+    grid-template-columns: repeat(15, 10px);
+    gap: 1px;
+  }
+
+  .pixel {
+    width: 10px;
+    height: 10px;
+    opacity: 0;
+    transform: scale(0.7);
+    animation: fadeIn 1.2s ease forwards;
+    animation-delay: calc(var(--i) * 0.15s);
+  }
+
+  /* Petal colors */
+  .petal-dark { background: #7a0f1a; }
+  .petal { background: #c1121f; }
+  .petal-light { background: #f2a1a8; }
+
+  /* Stem colors */
+  .stem { background: #2e7d32; }
+  .stem-dark { background: #1b5e20; }
+
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="rose">
+
+  <!-- 🌸 ROSE HEAD -->
+  <!-- Row 1 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel petal-dark" style="--i:1"></div>
+  <div class="pixel petal" style="--i:2"></div>
+  <div class="pixel petal" style="--i:3"></div>
+  <div class="pixel petal" style="--i:4"></div>
+  <div class="pixel petal" style="--i:5"></div>
+  <div class="pixel petal-dark" style="--i:6"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 2 -->
+  <div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel petal-dark" style="--i:7"></div>
+  <div class="pixel petal" style="--i:8"></div>
+  <div class="pixel petal-light" style="--i:9"></div>
+  <div class="pixel petal-light" style="--i:10"></div>
+  <div class="pixel petal-light" style="--i:11"></div>
+  <div class="pixel petal" style="--i:12"></div>
+  <div class="pixel petal-dark" style="--i:13"></div>
+  <div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 3 -->
+  <div class="pixel"></div>
+  <div class="pixel petal-dark" style="--i:14"></div>
+  <div class="pixel petal" style="--i:15"></div>
+  <div class="pixel petal-light" style="--i:16"></div>
+  <div class="pixel petal-light" style="--i:17"></div>
+  <div class="pixel petal-light" style="--i:18"></div>
+  <div class="pixel petal-light" style="--i:19"></div>
+  <div class="pixel petal-light" style="--i:20"></div>
+  <div class="pixel petal" style="--i:21"></div>
+  <div class="pixel petal-dark" style="--i:22"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- 🌿 STEM -->
+  <!-- Row 1 – 5 pixels -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem-dark" style="--i:23"></div>
+  <div class="pixel stem" style="--i:24"></div>
+  <div class="pixel stem" style="--i:25"></div>
+  <div class="pixel stem" style="--i:26"></div>
+  <div class="pixel stem-dark" style="--i:27"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 2 – 3 pixels -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem" style="--i:28"></div>
+  <div class="pixel stem-dark" style="--i:29"></div>
+  <div class="pixel stem" style="--i:30"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Rows 3–10 – 1 pixel each -->
+  <!-- Row 3 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem" style="--i:31"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 4 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem-dark" style="--i:32"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 5 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem" style="--i:33"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 6 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem-dark" style="--i:34"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 7 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem" style="--i:35"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 8 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem-dark" style="--i:36"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 9 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem" style="--i:37"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+  <!-- Row 10 -->
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+  <div class="pixel stem-dark" style="--i:38"></div>
+  <div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div><div class="pixel"></div>
+
+</div>
+
+</body>
+</html>
